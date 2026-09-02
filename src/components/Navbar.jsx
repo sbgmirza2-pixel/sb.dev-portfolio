@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Home, User, Cpu, Briefcase, Milestone, Mail } from 'lucide-react';
+import { Home, User, Cpu, Briefcase, Milestone, Star, Mail } from 'lucide-react';
 
 export default function Navbar() {
   const [activeSection, setActiveSection] = useState('hero');
@@ -11,6 +11,7 @@ export default function Navbar() {
     { id: 'skills', label: 'Skills', icon: Cpu },
     { id: 'projects', label: 'Projects', icon: Briefcase },
     { id: 'experience', label: 'Experience', icon: Milestone },
+    { id: 'reviews', label: 'Reviews', icon: Star },
     { id: 'contact', label: 'Contact', icon: Mail },
   ];
 

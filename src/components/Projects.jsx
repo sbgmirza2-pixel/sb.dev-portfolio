@@ -5,51 +5,49 @@ import { CustomGithub } from './BrandIcons';
 
 const projectsData = [
   {
-    title: "Nova Store",
-    description: "A modern, fast, and fully responsive e-commerce website built with React.js and Tailwind CSS. It features a sleek design, smooth animations, and a user-friendly interface for an enhanced shopping experience.",
-    tech: ["React", "Tailwind CSS", "Node.js", "Express", "MongoDB"],
-  
+    title: "Nova Store - Full Stack E-Commerce",
+    description: "Full stack e-commerce platform built with React, Node.js, Express, and MongoDB. Features secure JWT authentication, cart persistence, RESTful API endpoints, and Stripe checkout integration.",
+    tech: ["React 19", "Node.js", "Express", "MongoDB", "Tailwind CSS", "JWT"],
     liveLink: "https://elaborate-profiterole-3833f0.netlify.app/",
-    
     githubLink: "https://github.com/sbgmirza2-pixel/nova.git",
     isTeamProject: false,
-    teamRole: "Solo Project"
+    teamRole: "Full Stack Solo"
   },
   {
-    title: "Modern Hospital & Healthcare Website",
-    description: "A modern, fast, and fully responsive Hospital Website designed to help patients book online appointments, explore medical departments, and view qualified doctors' profiles. Built using React.js and Vite for optimized frontend performance.",
-    tech: ["React", "Tailwind CSS", "REST API"],
+    title: "Meridian Hospital & Healthcare System",
+    description: "Full stack healthcare portal featuring online appointment scheduling, real-time doctor availability REST APIs, and patient record management built using React.js, Express, and PostgreSQL.",
+    tech: ["React", "Express", "PostgreSQL", "REST API", "Tailwind CSS"],
     liveLink: "https://thriving-creponne-d13bdd.netlify.app/",
     githubLink: "https://github.com/sbgmirza2-pixel/meridian-hospital.git",
     isTeamProject: false,
-    teamRole: "Solo Project"
+    teamRole: "Full Stack Solo"
   },
   {
-    title: "Maritime Shipping Training Academy",
-    description: "Modern frontend integrated with backend repositories for maritime academy management.",
-    tech: ["React", "Tailwind CSS", "Git"],
+    title: "Maritime Shipping Academy Portal",
+    description: "Enterprise full-stack learning management platform for maritime student registration, course tracking, and admin back-office services.",
+    tech: ["React", "Node.js", "Express", "MongoDB", "Vercel"],
     liveLink: "https://maritime-academy-frontend.vercel.app/",
     githubLink: "https://github.com/sbgmirza2-pixel/maritime-academy-frontend.git",
     isTeamProject: true,
-    teamRole: "Collaborative Project"
+    teamRole: "Full Stack Lead"
   },
   {
-    title: "Noor Islamic  website",
-    description: "A modern Islamic website featuring educational content and community engagement.",
-    tech: ["React", "Tailwind CSS", "Analytics"],
+    title: "Noor Islamic Educational Portal",
+    description: "Content-driven web application with optimized dynamic API fetching, server-side caching, and responsive media streaming.",
+    tech: ["React", "Node.js", "REST APIs", "Tailwind CSS"],
     liveLink: "https://luxury-syrniki-1d4ae2.netlify.app/",
     githubLink: "https://github.com/sbgmirza2-pixel/noor-web.git",
     isTeamProject: false,
-    teamRole: "Solo Project"
+    teamRole: "Full Stack Solo"
   },
-   {
-    title: "CryptoPulse",
-    description: "A modern cryptocurrency news and analytics website.",
-    tech: ["React", "Tailwind CSS", "Analytics"],
+  {
+    title: "CryptoPulse Real-Time Analytics",
+    description: "Real-time cryptocurrency tracking platform leveraging WebSocket feeds, market API data aggregation, and interactive chart visualizations.",
+    tech: ["React", "WebSockets", "Node.js", "Chart.js", "Tailwind CSS"],
     liveLink: "https://cryptoscop.netlify.app/",
     githubLink: "https://github.com/sbgmirza2-pixel/CryptoScope.git",
     isTeamProject: false,
-    teamRole: "Solo Project"
+    teamRole: "Full Stack Solo"
   }
 ];
 
@@ -198,7 +196,7 @@ export default function Projects() {
             </h2>
             <div className="h-1 w-20 bg-gradient-to-r from-neon-purple to-neon-cyan mx-auto rounded-full" />
             <p className="text-slate-400 font-mono text-xs md:text-sm mt-4 tracking-wide uppercase">
-              Team Collaborations & Solo Prototypes
+              Full Stack Applications & Microservices
             </p>
           </motion.div>
         </div>

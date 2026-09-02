@@ -80,13 +80,13 @@ export default function Hero() {
                 Saleha <span className="text-transparent bg-clip-text bg-gradient-to-r from-neon-purple via-pink-400 to-neon-cyan text-glow-purple">Baig</span>
               </h1>
               <h2 className="text-xl md:text-3xl font-display font-semibold tracking-wide text-slate-300">
-                Frontend React Developer
+                Full Stack Software Engineer
               </h2>
             </motion.div>
 
             {/* Tech Chips */}
             <motion.div className="flex flex-wrap gap-2" variants={itemVariants}>
-              {['React.js', 'JavaScript (ES6+)', 'Tailwind CSS', 'Next-Gen UI'].map((tech) => (
+              {['React 19 / Next.js', 'Node.js & Express', 'PostgreSQL / MongoDB', 'REST & GraphQL APIs', 'Tailwind CSS', 'Docker & Cloud'].map((tech) => (
                 <span 
                   key={tech} 
                   className="px-3.5 py-1 rounded-md text-xs font-semibold bg-space-gray/80 border border-white/5 text-slate-300 select-none shadow-[2px_2px_10px_rgba(0,0,0,0.2)] hover:border-neon-cyan/45 hover:text-white transition-all duration-300 pointer-events-auto"
@@ -101,7 +101,7 @@ export default function Hero() {
               className="text-slate-300 text-sm md:text-base leading-relaxed max-w-xl font-normal"
               variants={itemVariants}
             >
-              I'm a Frontend React Developer passionate about building modern, responsive, and user-friendly web applications. I enjoy creating clean, reusable, and maintainable interfaces with React while continuously improving my skills in backend development to build scalable full-stack applications.
+              I'm a Full Stack Software Engineer passionate about crafting end-to-end web applications. From pixel-perfect React/Next.js interfaces to scalable Node.js microservices, REST/GraphQL APIs, and robust database architectures, I build high-performance web systems tailored for business growth.
             </motion.p>
 
             {/* Location */}

@@ -7,6 +7,7 @@ import About from './components/About';
 import SkillsCloud from './components/SkillsCloud';
 import Projects from './components/Projects';
 import Experience from './components/Experience';
+import Reviews from './components/Reviews';
 import Contact from './components/Contact';
 import InternshipFeature from './components/InternshipFeature';
 
@@ -29,6 +30,7 @@ export default function App() {
         <Projects />
         <InternshipFeature />
         <Experience />
+        <Reviews />
         <Contact />
       </main>
 
@@ -48,13 +50,13 @@ export default function App() {
                 SB.DEV
               </span>
               <p className="text-xs text-slate-400 max-w-sm leading-relaxed">
-                React Frontend Developer crafting high-performance, modern web interfaces & exploring backend architectures.
+                Full Stack Software Engineer crafting high-performance end-to-end web applications & scalable APIs.
               </p>
 
               {/* Status Badge */}
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-[11px] font-mono text-emerald-400 mt-1">
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                Open for Frontend Roles & Freelance
+                Open for Full Stack Roles & Freelance
               </div>
             </div>
 
@@ -68,6 +70,7 @@ export default function App() {
                 <a href="#skills" className="hover:text-neon-cyan transition-colors">Skills</a>
                 <a href="#projects" className="hover:text-neon-cyan transition-colors">Projects</a>
                 <a href="#experience" className="hover:text-neon-cyan transition-colors">Experience</a>
+                <a href="#reviews" className="hover:text-neon-cyan transition-colors">Reviews</a>
                 <a href="#contact" className="hover:text-neon-cyan transition-colors">Contact</a>
               </div>
             </div>

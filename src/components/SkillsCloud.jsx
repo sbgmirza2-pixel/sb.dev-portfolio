@@ -4,20 +4,20 @@ import { Cpu, Terminal, Flame, Database, Layers, Network, Compass, CheckCircle }
 
 export default function SkillsCloud() {
   const skills = [
-    { name: 'React.js', icon: Cpu, color: 'text-cyan-400 group-hover:shadow-[0_0_15px_rgba(34,211,238,0.4)]' },
-    { name: 'JavaScript (ES6+)', icon: Terminal, color: 'text-yellow-400 group-hover:shadow-[0_0_15px_rgba(250,204,21,0.4)]' },
-    { name: 'Tailwind CSS', icon: Flame, color: 'text-sky-400 group-hover:shadow-[0_0_15px_rgba(14,165,233,0.4)]' },
-    { name: 'HTML5', icon: Layers, color: 'text-orange-500 group-hover:shadow-[0_0_15px_rgba(249,115,22,0.4)]' },
-    { name: 'CSS3', icon: Layers, color: 'text-blue-500 group-hover:shadow-[0_0_15px_rgba(59,130,246,0.4)]' },
-    { name: 'Git', icon: Compass, color: 'text-red-500 group-hover:shadow-[0_0_15px_rgba(239,68,68,0.4)]' },
-    { name: 'GitHub', icon: Terminal, color: 'text-slate-200 group-hover:shadow-[0_0_15px_rgba(255,255,255,0.4)]' },
-    { name: 'React Router', icon: Network, color: 'text-red-400 group-hover:shadow-[0_0_15px_rgba(248,113,113,0.4)]' },
-    { name: 'REST API Integration', icon: Database, color: 'text-emerald-400 group-hover:shadow-[0_0_15px_rgba(52,211,153,0.4)]' },
-    { name: 'Responsive Design', icon: Layers, color: 'text-teal-400 group-hover:shadow-[0_0_15px_rgba(45,212,191,0.4)]' },
-    { name: 'Deployment', icon: CheckCircle, color: 'text-indigo-400 group-hover:shadow-[0_0_15px_rgba(129,140,248,0.4)]' },
-    { name: 'Debugging', icon: Terminal, color: 'text-amber-400 group-hover:shadow-[0_0_15px_rgba(251,191,36,0.4)]' },
-    { name: 'Reusable Components', icon: Cpu, color: 'text-purple-400 group-hover:shadow-[0_0_15px_rgba(168,85,247,0.4)]' },
-    { name: 'State Management', icon: Database, color: 'text-pink-400 group-hover:shadow-[0_0_15px_rgba(244,114,182,0.4)]' },
+    { name: 'React 19 & Next.js', icon: Cpu, color: 'text-cyan-400 group-hover:shadow-[0_0_15px_rgba(34,211,238,0.4)]' },
+    { name: 'Node.js & Express', icon: Terminal, color: 'text-emerald-400 group-hover:shadow-[0_0_15px_rgba(52,211,153,0.4)]' },
+    { name: 'TypeScript & JavaScript', icon: Terminal, color: 'text-blue-400 group-hover:shadow-[0_0_15px_rgba(96,165,250,0.4)]' },
+    { name: 'PostgreSQL & Prisma', icon: Database, color: 'text-indigo-400 group-hover:shadow-[0_0_15px_rgba(129,140,248,0.4)]' },
+    { name: 'MongoDB & Mongoose', icon: Database, color: 'text-green-500 group-hover:shadow-[0_0_15px_rgba(34,197,94,0.4)]' },
+    { name: 'RESTful & GraphQL APIs', icon: Network, color: 'text-purple-400 group-hover:shadow-[0_0_15px_rgba(168,85,247,0.4)]' },
+    { name: 'Tailwind CSS & Motion', icon: Flame, color: 'text-sky-400 group-hover:shadow-[0_0_15px_rgba(14,165,233,0.4)]' },
+    { name: 'WebSockets & Real-time', icon: Network, color: 'text-pink-400 group-hover:shadow-[0_0_15px_rgba(244,114,182,0.4)]' },
+    { name: 'Docker Containerization', icon: Layers, color: 'text-blue-500 group-hover:shadow-[0_0_15px_rgba(59,130,246,0.4)]' },
+    { name: 'JWT & OAuth Security', icon: CheckCircle, color: 'text-amber-400 group-hover:shadow-[0_0_15px_rgba(251,191,36,0.4)]' },
+    { name: 'Redis Caching Strategy', icon: Database, color: 'text-red-500 group-hover:shadow-[0_0_15px_rgba(239,68,68,0.4)]' },
+    { name: 'Git & GitHub CI/CD', icon: Compass, color: 'text-slate-200 group-hover:shadow-[0_0_15px_rgba(255,255,255,0.4)]' },
+    { name: 'System Architecture', icon: Layers, color: 'text-teal-400 group-hover:shadow-[0_0_15px_rgba(45,212,191,0.4)]' },
+    { name: 'State Management (Redux/Zustand)', icon: Cpu, color: 'text-yellow-400 group-hover:shadow-[0_0_15px_rgba(250,204,21,0.4)]' },
   ];
 
   // Helper to generate a unique random floating animation for each pill

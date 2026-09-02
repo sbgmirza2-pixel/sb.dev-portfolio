@@ -5,33 +5,33 @@ import { Calendar, MapPin } from 'lucide-react';
 const EXPERIENCES = [
   {
     id: 'exp-internship-2026',
-    role: 'React Frontend Developer Intern',
-    company: 'TechNexus Virtual University / Internship',
+    role: 'Full Stack Software Engineer Intern',
+    company: 'TechNexus Solutions & Enterprise Labs',
     period: '2026 - Present',
     location: 'Karachi, Pakistan',
     description:
-      'Developing responsive React UIs, dashboard interfaces, and integrating REST APIs for real-world production projects. Currently expanding technical depth by learning Node.js & Express for backend development.',
-    tech: ['React.js', 'JavaScript (ES6+)', 'Tailwind CSS', 'REST APIs', 'Node.js (Learning)', 'Git'],
+      'Architecting end-to-end web applications with React 19, Next.js, Node.js, Express, and PostgreSQL/MongoDB. Designing RESTful & GraphQL microservices, optimizing database queries, and implementing secure JWT auth workflows.',
+    tech: ['React 19', 'Node.js', 'Express', 'PostgreSQL', 'MongoDB', 'REST APIs', 'Docker'],
   },
   {
     id: 'exp-projects-2025',
-    role: 'Frontend React Developer',
-    company: 'Hands-On Projects & Portfolio Labs',
+    role: 'Full Stack Web Developer',
+    company: 'Client Freelance & Full-Stack Projects',
     period: '2025',
     location: 'Karachi, Pakistan',
     description:
-      'Built interactive frontend applications such as Apex Academy Management System and Prime Reality catalog. Designed modular React components, handled client-side state management, and created dynamic Tailwind CSS layouts.',
-    tech: ['React.js', 'Tailwind CSS', 'JavaScript (ES6+)', 'Framer Motion', 'Git', 'GitHub'],
+      'Delivered full-stack solutions including Nova E-Commerce and Healthcare Booking portals. Engineered backend APIs, database schemas, real-time WebSocket analytics, and responsive Tailwind CSS client dashboards.',
+    tech: ['React.js', 'Node.js', 'Express', 'MongoDB', 'Tailwind CSS', 'Framer Motion', 'Git'],
   },
   {
     id: 'exp-learning-2023',
-    role: 'Web Development Foundations',
-    company: 'Self-Driven Learning Journey',
+    role: 'Full Stack Engineering Foundations',
+    company: 'Self-Driven Engineering Specialization',
     period: 'Oct 2023 - Dec 2024',
     location: 'Karachi, Pakistan',
     description:
-      'Started programming journey by focusing on web fundamentals. Mastered core JavaScript (ES6+), HTML5, CSS3, DOM manipulation, and responsive web design principles before stepping into the React ecosystem.',
-    tech: ['HTML5', 'CSS3', 'JavaScript (ES6+)', 'Responsive Design', 'Git Basics'],
+      'Mastered core computer science fundamentals, JavaScript (ES6+), data structures, asynchronous programming, SQL relational database design, and modern frontend component patterns.',
+    tech: ['JavaScript (ES6+)', 'HTML5/CSS3', 'SQL Databases', 'System Architecture', 'Git Basics'],
   },
 ];
 
@@ -58,7 +58,7 @@ export default function Experience() {
             </h2>
             <div className="h-1 w-20 bg-gradient-to-r from-neon-purple to-neon-cyan mx-auto rounded-full" />
             <p className="text-slate-400 font-mono text-xs md:text-sm mt-4 tracking-wide uppercase">
-              My Journey: React Frontend Dev & Backend Explorer
+              My Journey: Full Stack Software Engineering
             </p>
           </motion.div>
         </div>

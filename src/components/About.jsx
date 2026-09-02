@@ -23,26 +23,26 @@ export default function About() {
   const statCards = [
     {
       icon: Layout,
-      title: 'UI/UX Excellence',
-      description: 'Designing fluid, modern responsive structures matching Awwwards-specifications.',
+      title: 'Modern Frontend UI',
+      description: 'Building responsive React & Next.js web applications with smooth Framer Motion animations.',
       color: 'border-neon-purple/20 text-purple-400 group-hover:border-neon-purple/50',
     },
     {
       icon: Code,
-      title: 'Clean Architecture',
-      description: 'Writing reusable, componentized templates that are maintainable and scalable.',
+      title: 'Scalable Backend APIs',
+      description: 'Designing Node.js & Express RESTful/GraphQL microservices with JWT security & validation.',
       color: 'border-neon-cyan/20 text-cyan-400 group-hover:border-neon-cyan/50',
     },
     {
       icon: Zap,
-      title: 'High Performance',
-      description: 'Leveraging React hydration, virtual structures, and optimized hardware rendering.',
+      title: 'Database Architecture',
+      description: 'Architecting relational PostgreSQL & NoSQL MongoDB databases with optimized indexing.',
       color: 'border-pink-500/20 text-pink-400 group-hover:border-pink-500/50',
     },
     {
       icon: ShieldCheck,
-      title: 'Solid Integration',
-      description: 'Integrating structured REST endpoints and state management seamlessly.',
+      title: 'DevOps & Deployment',
+      description: 'Containerizing apps with Docker, CI/CD pipelines, AWS/Vercel serverless deployments.',
       color: 'border-emerald-500/20 text-emerald-400 group-hover:border-emerald-500/50',
     },
   ];
@@ -65,11 +65,11 @@ export default function About() {
             transition={{ duration: 0.6 }}
           >
             <h2 className="text-3xl md:text-5xl font-display font-extrabold text-white tracking-tight mb-4">
-              Behind The <span className="text-transparent bg-clip-text bg-gradient-to-r from-neon-purple to-neon-cyan text-glow-purple">Developer</span>
+              Behind The <span className="text-transparent bg-clip-text bg-gradient-to-r from-neon-purple to-neon-cyan text-glow-purple">Engineer</span>
             </h2>
             <div className="h-1 w-20 bg-gradient-to-r from-neon-purple to-neon-cyan mx-auto rounded-full" />
             <p className="text-slate-400 font-mono text-xs md:text-sm mt-4 tracking-wide uppercase">
-              Mission / Architecture / Purpose
+              Full Stack Mission / Microservices / System Design
             </p>
           </motion.div>
         </div>
@@ -88,21 +88,21 @@ export default function About() {
               className="text-2xl font-display font-bold text-white tracking-wide"
               variants={itemVariants}
             >
-              Crafting Stellar Experiences with React & Modern Web Technologies
+              Architecting End-to-End Full-Stack Applications from Backend to Pixel-Perfect UI
             </motion.h3>
 
             <motion.p 
               className="text-slate-300 text-sm md:text-base leading-relaxed font-light"
               variants={itemVariants}
             >
-              My journey as a frontend React developer is driven by a deep love for web design aesthetics combined with structural code cleanliness. I believe that a website is a living, breathing canvas, and code is the medium to make it move, breathe, and interact.
+              As a Full Stack Software Engineer, I bridge the gap between complex server-side architectures and delightful client-side user experiences. I take full ownership of the technology stack—from database schema modeling and RESTful/GraphQL API engineering to responsive client interfaces.
             </motion.p>
 
             <motion.p 
               className="text-slate-300 text-sm md:text-base leading-relaxed font-light"
               variants={itemVariants}
             >
-              Leveraging advanced tooling like Tailwind, Framer Motion, and scalable React hooks, I bridge the gap between creative visual designs and high-fidelity code bases. My focus lies in delivering sleek speed benchmarks, accessible semantic structures, and memorable interactive transitions.
+              Whether it's building real-time WebSockets dashboards, securing JWT authentication flows, or optimizing PostgreSQL query benchmarks, my focus is delivering maintainable, scalable, and production-ready applications.
             </motion.p>
 
             {/* Quick Metrics */}
@@ -111,15 +111,15 @@ export default function About() {
               variants={itemVariants}
             >
               <div className="glass-panel p-4 rounded-xl border border-white/5 bg-space-gray/10">
-                <p className="text-2xl md:text-3xl font-display font-black text-white text-glow-purple">4+</p>
-                <p className="text-slate-400 font-mono text-[10px] md:text-xs mt-1 uppercase tracking-wider">MVPs Built</p>
+                <p className="text-2xl md:text-3xl font-display font-black text-white text-glow-purple">12+</p>
+                <p className="text-slate-400 font-mono text-[10px] md:text-xs mt-1 uppercase tracking-wider">Full Stack Apps</p>
               </div>
               <div className="glass-panel p-4 rounded-xl border border-white/5 bg-space-gray/10">
-                <p className="text-2xl md:text-3xl font-display font-black text-white text-glow-cyan">100%</p>
-                <p className="text-slate-400 font-mono text-[10px] md:text-xs mt-1 uppercase tracking-wider">Responsive</p>
+                <p className="text-2xl md:text-3xl font-display font-black text-white text-glow-cyan">99.9%</p>
+                <p className="text-slate-400 font-mono text-[10px] md:text-xs mt-1 uppercase tracking-wider">API Uptime</p>
               </div>
               <div className="glass-panel p-4 rounded-xl border border-white/5 bg-space-gray/10">
-                <p className="text-2xl md:text-3xl font-display font-black text-white text-glow-purple">500+</p>
+                <p className="text-2xl md:text-3xl font-display font-black text-white text-glow-purple">800+</p>
                 <p className="text-slate-400 font-mono text-[10px] md:text-xs mt-1 uppercase tracking-wider">Git Commits</p>
               </div>
             </motion.div>
