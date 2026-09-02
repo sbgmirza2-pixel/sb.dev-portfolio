@@ -5,6 +5,15 @@ import { CustomGithub } from './BrandIcons';
 
 const projectsData = [
   {
+    title: "Falcon Cast - Live Sports & Media Portal",
+    description: "Full stack media streaming web portal & APK platform for live sports, IPTV channels, and VOD entertainment. Engineered with Next.js App Router, structured JSON-LD schema SEO, Lucide UI, and Vercel edge deployment.",
+    tech: ["Next.js", "React 19", "Tailwind CSS", "Vercel", "SEO / Schema", "REST API"],
+    liveLink: "https://falcon-alpha-sooty.vercel.app/",
+    githubLink: "https://github.com/sbgmirza2-pixel",
+    isTeamProject: false,
+    teamRole: "Full Stack Solo"
+  },
+  {
     title: "Nova Store - Full Stack E-Commerce",
     description: "Full stack e-commerce platform built with React, Node.js, Express, and MongoDB. Features secure JWT authentication, cart persistence, RESTful API endpoints, and Stripe checkout integration.",
     tech: ["React 19", "Node.js", "Express", "MongoDB", "Tailwind CSS", "JWT"],
